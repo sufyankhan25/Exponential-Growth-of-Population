@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exponential Population Growth</title>
+  <link rel="stylesheet" href="jss.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Exponential Growth of Population</h1>
+    <form id="growth-form">
+      <label for="initial-population">Initial Population (P₀):</label>
+      <input type="number" id="initial-population" placeholder="Enter initial population" required>
+
+      <label for="growth-rate">Growth Rate (r):</label>
+      <input type="number" id="growth-rate" placeholder="Enter growth rate (e.g., 0.05)" step="0.01" required>
+
+      <label for="time-period">Time Period (t):</label>
+      <input type="number" id="time-period" placeholder="Enter time period (years)" required>
+
+      <label for="steps">Steps:</label>
+      <input type="number" id="steps" placeholder="Enter number of steps" required>
+
+      <button type="submit">Simulate Growth</button>
+    </form>
+    <canvas id="growth-chart"></canvas>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="program.js"></script>
+</body>
+</html>
